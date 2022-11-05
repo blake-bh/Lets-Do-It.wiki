@@ -15,3 +15,7 @@ November 1st, 2022
 
 during this meeting we went over how we were going to make some small changes to the look of our website including the colors we are going to use as well as how we plan on using a database to allow users to create profiles and store and update changes to their posts and tables
 
+November 4st, 2022
+
+met again today to discuss what API's could be of use to us and how to implement them
+
