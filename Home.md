@@ -19,3 +19,7 @@ November 4st, 2022
 
 met again today to discuss what API's could be of use to us and how to implement them
 
+November 23, 2022
+
+met today over zoom and talked about how were going to use and pull from a database. Lastly, we talked about how to fix up everyones pages to make them look exactly how we want them.
+
